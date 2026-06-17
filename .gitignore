@@ -8,7 +8,6 @@ venv/
 .DS_Store
 # Generated artifacts (keep results/ tracked selectively if desired)
 results/*.png
-results/*.json
 !results/.gitkeep
 
 *.log

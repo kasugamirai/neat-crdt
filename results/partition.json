@@ -1,0 +1,22 @@
+{
+  "consistency_timeline": [
+    8,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "converged_to_one_after_heal": true,
+  "distinct_during_partition": 8,
+  "xor_partition_final": 3.9835271515585284,
+  "xor_free_final": 3.9904877006841684
+}

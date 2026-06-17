@@ -1,0 +1,17 @@
+{
+  "seeds": [
+    0,
+    1
+  ],
+  "max_steps": 400,
+  "centralized_final": 400.0,
+  "decentralized_final": 400.0,
+  "centralized_solve_gens": [
+    3,
+    2
+  ],
+  "decentralized_solve_gens": [
+    0,
+    2
+  ]
+}

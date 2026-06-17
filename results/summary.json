@@ -1,0 +1,160 @@
+{
+  "alignment": {
+    "alignment_scaling": {
+      "replicas": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32
+      ],
+      "semantic": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "naive": [
+        5,
+        10,
+        20,
+        40,
+        80,
+        160
+      ]
+    },
+    "collaborative_editing": {
+      "2": {
+        "converged_after_heal": true,
+        "diverged_during_partition": true,
+        "semantic_hidden": 9,
+        "naive_hidden": 12,
+        "duplication_factor": 1.333,
+        "ref_violations": 0,
+        "cycles": 0,
+        "comm_units": 60
+      },
+      "4": {
+        "converged_after_heal": true,
+        "diverged_during_partition": true,
+        "semantic_hidden": 11,
+        "naive_hidden": 24,
+        "duplication_factor": 2.182,
+        "ref_violations": 0,
+        "cycles": 0,
+        "comm_units": 360
+      },
+      "6": {
+        "converged_after_heal": true,
+        "diverged_during_partition": true,
+        "semantic_hidden": 14,
+        "naive_hidden": 36,
+        "duplication_factor": 2.571,
+        "ref_violations": 0,
+        "cycles": 0,
+        "comm_units": 900
+      },
+      "8": {
+        "converged_after_heal": true,
+        "diverged_during_partition": true,
+        "semantic_hidden": 14,
+        "naive_hidden": 48,
+        "duplication_factor": 3.429,
+        "ref_violations": 0,
+        "cycles": 0,
+        "comm_units": 1680
+      }
+    }
+  },
+  "xor": {
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "centralized_final": 3.9279024543459204,
+    "decentralized_final": 3.9939540733237977,
+    "centralized_solve_gens": [
+      19,
+      47,
+      42
+    ],
+    "decentralized_solve_gens": [
+      23,
+      45,
+      51
+    ]
+  },
+  "cartpole": {
+    "seeds": [
+      0,
+      1
+    ],
+    "max_steps": 400,
+    "centralized_final": 400.0,
+    "decentralized_final": 400.0,
+    "centralized_solve_gens": [
+      3,
+      2
+    ],
+    "decentralized_solve_gens": [
+      0,
+      2
+    ]
+  },
+  "partition": {
+    "consistency_timeline": [
+      8,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "converged_to_one_after_heal": true,
+    "distinct_during_partition": 8,
+    "xor_partition_final": 3.9835271515585284,
+    "xor_free_final": 3.9904877006841684
+  },
+  "scalability": {
+    "replicas": [
+      2,
+      4,
+      8,
+      16
+    ],
+    "seeds": [
+      0
+    ],
+    "final_fitness": {
+      "2": 3.498,
+      "4": 3.963,
+      "8": 3.967,
+      "16": 3.923
+    },
+    "comm_units": {
+      "2": 222,
+      "4": 828,
+      "8": 1680,
+      "16": 3676
+    },
+    "solved_fraction": {
+      "2": 0.0,
+      "4": 1.0,
+      "8": 1.0,
+      "16": 1.0
+    },
+    "alignment_correctness_all_R": 1.0
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "alignment_scaling": {
+    "replicas": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32
+    ],
+    "semantic": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "naive": [
+      5,
+      10,
+      20,
+      40,
+      80,
+      160
+    ]
+  },
+  "collaborative_editing": {
+    "2": {
+      "converged_after_heal": true,
+      "diverged_during_partition": true,
+      "semantic_hidden": 9,
+      "naive_hidden": 12,
+      "duplication_factor": 1.333,
+      "ref_violations": 0,
+      "cycles": 0,
+      "comm_units": 60
+    },
+    "4": {
+      "converged_after_heal": true,
+      "diverged_during_partition": true,
+      "semantic_hidden": 11,
+      "naive_hidden": 24,
+      "duplication_factor": 2.182,
+      "ref_violations": 0,
+      "cycles": 0,
+      "comm_units": 360
+    },
+    "6": {
+      "converged_after_heal": true,
+      "diverged_during_partition": true,
+      "semantic_hidden": 14,
+      "naive_hidden": 36,
+      "duplication_factor": 2.571,
+      "ref_violations": 0,
+      "cycles": 0,
+      "comm_units": 900
+    },
+    "8": {
+      "converged_after_heal": true,
+      "diverged_during_partition": true,
+      "semantic_hidden": 14,
+      "naive_hidden": 48,
+      "duplication_factor": 3.429,
+      "ref_violations": 0,
+      "cycles": 0,
+      "comm_units": 1680
+    }
+  }
+}

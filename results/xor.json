@@ -1,0 +1,19 @@
+{
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "centralized_final": 3.9279024543459204,
+  "decentralized_final": 3.9939540733237977,
+  "centralized_solve_gens": [
+    19,
+    47,
+    42
+  ],
+  "decentralized_solve_gens": [
+    23,
+    45,
+    51
+  ]
+}
