@@ -1,0 +1,14 @@
+/target
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+.DS_Store
+# Generated artifacts (keep results/ tracked selectively if desired)
+results/*.png
+results/*.json
+!results/.gitkeep
+
+*.log

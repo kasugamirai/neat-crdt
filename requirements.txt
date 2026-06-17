@@ -1,0 +1,10 @@
+# Core (cross-platform, used for verified numpy path)
+numpy>=1.24
+matplotlib>=3.6
+
+# Dev
+pytest>=7.0
+
+# Apple-Silicon acceleration (macOS arm64 only; install separately):
+#   pip install mlx
+# Not listed as a hard dependency so the project remains installable on Linux/CI.

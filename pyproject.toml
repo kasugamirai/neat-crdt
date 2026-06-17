@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "neat-crdt"
+version = "0.1.0"
+description = "Semantic-Identity Graph CRDTs: coordination-free naming of equivalent concurrent mutations, with decentralized neuroevolution (NEAT) as a driving case."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "YU XIAO" }]
+license = { text = "MIT" }
+dependencies = [
+    "numpy>=1.24",
+    "matplotlib>=3.6",
+]
+
+[project.optional-dependencies]
+# Apple-Silicon acceleration. Only installable/usable on macOS arm64 (Metal).
+mlx = ["mlx>=0.10"]
+dev = ["pytest>=7.0"]
+
+[tool.setuptools.packages.find]
+include = ["neat_crdt*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
